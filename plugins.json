@@ -53,6 +53,11 @@
   "image": "clarity.png",
   "versions": [
    {
+    "version": "0.1.3",
+    "sha256": "32422017bdcaeadb0d223125f5eb35d69b67a2e68436e4faac251cd9157d5457",
+    "url": "https://github.com/musika08/clarity/releases/download/v0.1.3/clarity-0.1.3.zip"
+   },
+   {
     "version": "0.1.2",
     "sha256": "cc6b722c909874b038778cf000e41dab326f57977ad46cffbe2ecacfb74ebae2",
     "url": "https://github.com/musika08/clarity/releases/download/v0.1.2/clarity-0.1.2.zip"
